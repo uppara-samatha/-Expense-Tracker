@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Total Expenses</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Total Expenses: ${{ total }}</h1>
+    <h2>By Category:</h2>
+    <ul>
+      {% for cat, amt in category_totals.items() %}
+        <li>{{ cat }}: ${{ amt }}</li>
+      {% endfor %}
+    </ul>
+    <a href="/">⬅ Back</a>
+  </div>
+</body>
+</html>
